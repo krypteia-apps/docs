@@ -28,21 +28,16 @@ Robinhood Chain mainnet, chain ID `4663`.
 
 | Contract | Address |
 | :--- | :--- |
-| `ShieldedPool` | `0x0D8309714E714CdEe4219aeDe1293F5108Ae406A` |
-| `UniswapAdapter` | `0x35A4D9B00BE28152B9EF43EAd962DfDCD222d6C9` |
-| `StealthRegistry` | `0x152D29bFE68832C12004E722Ad155198CB69E0c1` |
-| `Groth16Verifier` | `0x0d08FE76e404C8b2F505d75b0cFAB2eb1964067F` |
+| `ShieldedPool` | [`0x0D8309714E714CdEe4219aeDe1293F5108Ae406A`](https://robinhoodchain.blockscout.com/address/0x0D8309714E714CdEe4219aeDe1293F5108Ae406A) |
+| `UniswapAdapter` | [`0x35A4D9B00BE28152B9EF43EAd962DfDCD222d6C9`](https://robinhoodchain.blockscout.com/address/0x35A4D9B00BE28152B9EF43EAd962DfDCD222d6C9) |
+| `StealthRegistry` | [`0x152D29bFE68832C12004E722Ad155198CB69E0c1`](https://robinhoodchain.blockscout.com/address/0x152D29bFE68832C12004E722Ad155198CB69E0c1) |
+| `Groth16Verifier` | [`0x0d08FE76e404C8b2F505d75b0cFAB2eb1964067F`](https://robinhoodchain.blockscout.com/address/0x0d08FE76e404C8b2F505d75b0cFAB2eb1964067F) |
 
-## Related
-
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/krypteia-apps/contracts) | The contract source, tests and a script that compares the deployed bytecode |
-| [circuits](https://github.com/krypteia-apps/circuits) | The circuit, the proving key and the trusted setup |
-| [interfaces](https://github.com/krypteia-apps/interfaces) | The ABIs and the contract addresses |
-| [verify](https://github.com/krypteia-apps/verify) | Checks the deployed contracts against the source |
-| [api](https://github.com/krypteia-apps/api) | The public read API |
+The app is at [krypteia.vercel.app](https://krypteia.vercel.app), the public read API at `https://krypteia.vercel.app/api`
+([reference](https://github.com/krypteia-apps/api)), and the contracts on Robinhood Chain mainnet (chain ID 4663):
+[contracts](https://github.com/krypteia-apps/contracts) · [circuits](https://github.com/krypteia-apps/circuits) ·
+[interfaces](https://github.com/krypteia-apps/interfaces) · [verify](https://github.com/krypteia-apps/verify).
 
 ## License
 
-[MIT](LICENSE)
+MIT
